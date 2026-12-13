@@ -3,7 +3,7 @@
   "source": "네이버 스마트플레이스 예약현황 2주 보기 (https://partner.booking.naver.com/bizes/667875/booking-calendar-view)",
   "sourceNote": "네이버 스마트플레이스 예약현황 기준",
   "bookingUrl": "https://booking.naver.com/booking/3/bizes/667875",
-  "updatedAt": "2026-12-14T00:44:21+09:00",
+  "updatedAt": "2026-12-14T08:43:25+09:00",
   "dateRange": {
     "from": "2026-12-14",
     "to": "2027-03-01"
@@ -584,7 +584,7 @@
       "label": "1/9",
       "weekday": "토",
       "status": {
-        "sol1": "예약가능",
+        "sol1": "확정",
         "sol2": "예약가능",
         "sol8": "예약가능",
         "sol9": "예약가능",
@@ -628,7 +628,7 @@
       "label": "1/10",
       "weekday": "일",
       "status": {
-        "sol1": "예약가능",
+        "sol1": "확정",
         "sol2": "예약가능",
         "sol8": "예약가능",
         "sol9": "예약가능",
